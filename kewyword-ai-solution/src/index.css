@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+/* body{
+  background-color: orange;
+} */
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #020617;
+}
